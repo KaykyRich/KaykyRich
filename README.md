@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Kayky%20Santos&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20C%23%20%7C%20.NET%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Kayky%20Santos%20Pessoa&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20C%23%20%7C%20.NET%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" alt="header" />
 
 <a href="https://github.com/KaykyRich">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4AA&center=true&vCenter=true&width=700&lines=Do+SQL+ao+front%2C+passando+pelo+backend;Bugs+em+produ%C3%A7%C3%A3o%3F+Eu+ca%C3%A7o+%F0%9F%90%9B;Construindo+agentes+que+realmente+funcionam+%F0%9F%A4%96;RAG%2C+Embeddings%2C+Harness+e+muito+caf%C3%A9+%E2%98%95" alt="Typing SVG" />
